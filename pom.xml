@@ -1,3 +1,4 @@
+```xml
 <?xml version="1.0" encoding="UTF-8"?>
 
 <project xmlns="http://maven.apache.org/POM/4.0.0"
@@ -15,6 +16,7 @@
     <properties>
         <maven.compiler.source>11</maven.compiler.source>
         <maven.compiler.target>11</maven.compiler.target>
+        <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
     </properties>
 
     <dependencies>
@@ -50,12 +52,14 @@
 
         </plugins>
     </build>
+
+    <!-- Nexus Repository Configuration -->
     <distributionManagement>
-    <repository>
-        <id>nexus-releases</id>
-        <name>Nexus Releases</name>
-        <url>http://13.232.46.88:8081/repository/java-packages_new/</url>
-    </repository>
-</distributionManagement>
+        <repository>
+            <id>nexus-releases</id>
+            <name>Nexus Releases</name>
+            <url>http://13.232.46.88:8081/repository/java-packages_new/</url>
+        </repository>
+    </distributionManagement>
 
 </project>
